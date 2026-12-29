@@ -25,13 +25,13 @@ pub trait SubmissionHandler {
     #[cfg(feature = "debugger")]
     fn should_enter_debugger(&mut self) -> Result<bool>;
 
+    #[allow(missing_docs, clippy::missing_errors_doc)]
     /// The [Coordinator][crate::coordinator::Coordinator] informs the submitter that the execution
     /// of the flow has ended
     ///
     /// # Errors
     ///
     /// Returns an error if the message corresponding to the flow has ended cannot be sent
-    #[allow(missing_docs, clippy::missing_errors_doc)]
     fn flow_execution_ended(
         &mut self,
         state: &RunState,
