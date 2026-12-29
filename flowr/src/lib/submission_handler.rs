@@ -31,6 +31,7 @@ pub trait SubmissionHandler {
     /// # Errors
     ///
     /// Returns an error if the message corresponding to the flow has ended cannot be sent
+    #[allow(missing_docs, clippy::missing_errors_doc)]
     fn flow_execution_ended(
         &mut self,
         state: &RunState,
