@@ -8,6 +8,7 @@ use crate::run_state::RunState;
 /// Programs that wish to submit a flow for execution via a
 /// [Submission][flowcore::model::submission::Submission] and
 /// then track it's execution (such as a CLI or a UI) should implement this trait
+#[allow(missing_docs, clippy::missing_errors_doc)]
 pub trait SubmissionHandler {
     /// Execution of the flow is starting
     ///
